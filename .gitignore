@@ -1,0 +1,42 @@
+# Python virtual environment
+venv/
+.env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# CSV files (dataset)
+*.csv
+
+# Hugging Face / fine-tuning outputs
+checkpoints/
+outputs/
+runs/
+logs/
+output_gpt2_fast/
+
+# GPT-2 fine-tuning outputs
+models/output_gpt2_fast/
+
+
+# PyTorch model files
+*.pt
+*.bin
+*.ckpt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
